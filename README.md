@@ -3,6 +3,9 @@
 **无需 Root，把多个真实 Android 应用的实时画面和触控装进一块自建控制中心。**  
 通过 Shizuku 启动 shell 侧服务，为每个应用创建独立的 **TRUSTED 虚拟屏**；画面由 SurfaceFlinger 直接合成进卡片，触控和返回键再注入回对应虚拟屏。不是截屏轮播，也不是系统的小窗 / 分屏。
 
+**GitHub 仓库：** https://github.com/639469715/ShadeDeck  
+**发布页 / Releases：** https://github.com/639469715/ShadeDeck/releases/tag/v1.0.0
+
 ![幕控台实机模拟器截图总览](docs/screenshots/overview.png)
 
 > 图中是 Android 16（API 36）模拟器上的真实运行画面：6 个同时运行的第三方/系统应用、四格、六格、铺满焦点切换，以及被加入系统下拉快捷设置后的「幕控台」磁贴。
