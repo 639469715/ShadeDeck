@@ -1,5 +1,7 @@
 # 幕控台 · ShadeDeck v1.0.0
 
+**简体中文** | [English](README_EN.md)
+
 **无需 Root，把多个真实 Android 应用的实时画面和触控装进一块自建控制中心。**  
 通过 Shizuku 启动 shell 侧服务，为每个应用创建独立的 **TRUSTED 虚拟屏**；画面由 SurfaceFlinger 直接合成进卡片，触控和返回键再注入回对应虚拟屏。不是截屏轮播，也不是系统的小窗 / 分屏。
 
